@@ -1,4 +1,8 @@
-import { PartialType } from '@nestjs/mapped-types';
-import { CreateItemDto } from './create-item.dto';
+export class UpdateSellItemDto {
+  id: string;
+  quantity: number;
+}
 
-export class UpdateItemDto extends PartialType(CreateItemDto) {}
+export class UpdateSellRequestDto {
+  sales: UpdateSellItemDto[];
+}
